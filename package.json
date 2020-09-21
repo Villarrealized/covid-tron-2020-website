@@ -1,0 +1,16 @@
+{
+  "name": "covid-tron-2020",
+  "version": "1.0.0",
+  "description": "Covid Tron 2020",
+  "scripts": {
+    "precommit:server": "cd server && npm run precommit"
+  },
+  "devDependencies": {
+    "husky": "^4.3.0"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm run precommit:server"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+version: "3"
+services:
+  website:
+    container_name: covid-tron-2020-dev
+    restart: on-failure
+    build: server
+    image: exnihilo/covid-tron-2020-dev
+    env_file: ./server/.env
+    expose:
+      - 80
+    volumes:
+      - ./server:/app
+      - /app/node_modules/
+networks:
+  default:
+    external:
+      name: nginx-proxy

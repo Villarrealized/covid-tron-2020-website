@@ -1,0 +1,16 @@
+version: "3"
+services:
+  web:
+    container_name: covid-tron-2020
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+    image: exnihilo/covid-tron-2020
+    env_file: server/.env
+    expose:
+      - 80
+networks:
+  default:
+    external:
+      name: nginx-proxy
