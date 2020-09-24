@@ -103,6 +103,10 @@ h2 {
 h3 {
     font-size: 1.3rem;
 }
+h4 {
+    font-size: 1rem;
+    font-weight: 400;
+}
 p {
     font-family: Montserrat, sans-serif;
     font-size: 0.9375rem; /* 15px */
