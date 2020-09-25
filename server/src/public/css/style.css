@@ -477,7 +477,7 @@ button {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0,0,0,0.3);
+    background-color: rgba(0,0,0,0.1);
 }
 .hero-caption {
     position: absolute;
@@ -513,7 +513,7 @@ button {
 }
 /* --------------------------- /////////// IV. ABOUT SECTION /////////// --------------------------- */
 #about-section {
-    background-image: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0) 100%), url(../images/bg.jpg);
+    background-image: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0) 100%), url(../images/bg4.jpg);
 }
 
 /* -RESPONSIVE STYLES- */
@@ -528,13 +528,13 @@ button {
     padding: 10vh 5vw;
 }
 #features-section .feature-card:nth-child(1) {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/feature.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/bg2.jpg);
 }
 #features-section .feature-card:nth-child(2) {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/feature.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/bg3.jpg);
 }
 #features-section .feature-card:nth-child(3) {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/feature.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/bg1.jpg);
 }
 .features h2 {
     margin-top: 30vh;
@@ -643,7 +643,7 @@ button {
 
 /* --------------------------- /////////// VII. CTA SECTION /////////// --------------------------- */
 #cta-section {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../images/bg.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../images/bg1.jpg);
 }
 .game-box {
     float: right;
