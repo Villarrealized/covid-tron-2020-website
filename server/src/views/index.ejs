@@ -51,11 +51,11 @@
 </head>
 <body>
     <!-- Loading Screen -->
-    <div id="loader-wrapper">
+    <!-- <div id="loader-wrapper">
         <h1 class="loader-logo colored">COVIDTron 2020</h1>
         <div id="progress"></div>
         <h3 class="loader-text">LOADING</h3>
-    </div>
+    </div> -->
     <!-- //// HEADER //// -->
     <header id="main-header">
         <nav class="navbar fixed-top navbar-expand-lg navbar-dark">
@@ -240,10 +240,10 @@
                 <div class="col-md-6">
                     <h1>JOIN<br>THE<br>FIGHT</h1>
                     <a class="button" href="#">BUY NOW</a>
-                    <p data-toggle="modal" data-target="#systemreq" class="modal-expand">System Requirements</p>
+                    <!-- <p data-toggle="modal" data-target="#systemreq" class="modal-expand">System Requirements</p> -->
                 </div>
                 <!-- System Requirements Modal -->
-                <div class="modal fade" id="systemreq" tabindex="-1" role="dialog" aria-labelledby="system requirements" aria-hidden="true">
+                <!-- <div class="modal fade" id="systemreq" tabindex="-1" role="dialog" aria-labelledby="system requirements" aria-hidden="true">
                   <div class="modal-dialog modal-lg" role="document">
                     <div class="modal-content">
                       <div class="modal-header">
@@ -276,7 +276,7 @@
                       </div>
                     </div>
                   </div>
-                </div>
+                </div> -->
             </div>
             <div class="row text-center">
                 <div class="col-md-6">
@@ -333,16 +333,29 @@
                 <div class="col-lg-6 col-md-12">
                     <div class="row tiny-margin">
                         <div class="col-md-12">
-                            <h1>STAY IN TOUCH</h1>
+                            <h1>GET IN TOUCH</h1>
                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam venenatis tortor ut facilisis semper. Pellentesque dignissim sem in tincidunt aliquet.</p>
                         </div>
                     </div>
-                    <div id="newsletter-box" class="row tiny-margin">
+                    <div id="contact-box" class="row tiny-margin">
                         <div class="col-md-12">
-                            <h3>NEWSLETTER</h3>
-                            <form id="newsletter" data-toggle="validator">
-                                <input type="email" id="emailsign" placeholder="Your Email Address"> <!-- Email Field -->
-                                <button type="submit" id="form-signup" class="button">SUBSCRIBE</button>
+                            <form id="contact" data-toggle="validator">
+                                <div class="form-group">
+                                    <input type="name" id="name" placeholder="Your Name" required>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" placeholder="Your Email Address" required>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea rows="3" id="message" placeholder="Your Message" required></textarea>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group" style="margin: 0 auto;">
+                                    <div class="g-recaptcha" data-theme="dark" data-sitekey="6Lfu4NAZAAAAAJH5PMCL5eYV45p51Iytt8ftSegG"></div>
+                                </div>
+                                <button type="submit" id="form-signup" class="button">SEND MESSAGE</button>
                                 <div id="msgSignup" class="h3 text-center hidden"></div>
                             </form>
                         </div>
@@ -370,37 +383,26 @@
             <div class="row text-center">
                 <div class="col-md-12">
                     <div class="row brands">
-                        <div class="col-md-4">
-                            <!--
+                        <div class="col-md-4 offset-md-4">
                             <a href="#">
-                                <img src="images/brand1.png" class="img-fluid">
+                                <img src="images/brand.png" class="img-fluid">
                             </a>
-                            -->
-                        </div>
-                        <div class="col-md-4">
-                            <a href="#">
-                                <img src="images/brand2.png" class="img-fluid">
-                            </a>
-                        </div>
-                        <div class="col-md-4">
-                            <!--
-                            <a href="#">
-                                <img src="images/brand3.png" class="img-fluid">
-                            </a>
-                            -->
                         </div>
                     </div>
                 </div>
             </div>
             <div class="row text-center">
                 <div class="col-md-12">
-                    <p id="copyright">&copy; Ex Nihilo Studios, LLC <span id="year"> </span> - Interactive Entertainment Developer <a href="https://exnihilodev.com">Ex Nihilo Studios</a></p><!-- Copyright Text -->
+                    <p id="copyright">
+                        &copy; <span id="year">2020</span> <a href="https://www.exnihilodev.com">Ex Nihilo Studios, LLC</a> - Interactive Entertainment Developer
+                    </p>
                 </div>
             </div>
         </div>
     </div>
 
     <!-- //// SCRIPTS //// -->
+    <script src='https://www.google.com/recaptcha/api.js'></script>
     <script src="js/vendor/jquery-3.4.0.min.js"></script>
     <script src="js/vendor/popper.min.js"></script>
     <script src="js/vendor/bootstrap.min.js"></script>
@@ -408,6 +410,6 @@
     <script src="js/vendor/jquery-modal-video.min.js"></script>
     <script src="js/vendor/lightbox.min.js"></script>
     <script src="js/vendor/validator.min.js"></script>
-    <script src="js/arsnl.js"></script>
+    <script src="js/index.js"></script>
 </body>
 </html>
