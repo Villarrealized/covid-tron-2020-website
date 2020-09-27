@@ -107,7 +107,7 @@ $(document).ready(() => {
 
   function signupSuccess() {
     $('#contact')[0].reset();
-    signupMSG(true, 'Your message has been sent!');
+    signupMSG(true, 'Your message has been sent! We will be in touch soon.');
   }
 
   function signupMSG(valid, msg) {
