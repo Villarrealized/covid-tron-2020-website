@@ -204,7 +204,7 @@ button {
 }
 .button {
     height: auto;
-    margin: 10px auto;
+    margin: 20px auto;
     padding: 10px 15px;
     font-size: 1rem;
     font-family: Montserrat, sans-serif;
@@ -780,12 +780,18 @@ input {
 #contact-box h2 {
     margin-bottom: 20px;
 }
+.hero-caption a {
+    margin-top: 40px;
+    display: block;
+    width: 150px;
+}
 #contact-box .button {
     color: #FFF;
     background: #7f0e10;
     border-bottom: 4px solid #600b0b;
     height: 45px;
     display: block;
+    margin: 10px auto;
 }
 #contact-box .button:hover {
     background: #600b0b;
