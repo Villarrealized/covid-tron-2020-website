@@ -22,11 +22,11 @@ router.post('/', (req, res) => {
     }
 
     const email = {
-      from: `${req.body.name} <${req.body.email}>`,
+      from: 'COVIDTron 2020 <mail@covidtron2020.com>',
       to: `Ex Nihilo Studios <${process.env.CONTACT_EMAIL}>`,
-      subject: 'Contact Form | COVIDTron 2020',
-      text: `FROM: ${req.body.name} \nMESSAGE: ${req.body.message}`,
-      html: `<b>FROM:</b> ${req.body.name} <br><b>MESSAGE:</b> ${req.body.message}`,
+      subject: `Contact Form - FROM: ${req.body.email}`,
+      text: `FROM: ${req.body.name} <${req.body.email}> \nMESSAGE: ${req.body.message}`,
+      html: `<b>FROM:</b> ${req.body.name} <${req.body.email}> <br><b>MESSAGE:</b> ${req.body.message}`,
     };
 
     console.log(email);
