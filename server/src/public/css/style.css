@@ -742,7 +742,7 @@ button {
 }
 /* --------------------------- /////////// IX. EXTRAS /////////// --------------------------- */
 #extras {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(../images/bg.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(../images/screen5.png);
 }
 #extras .headline {
     margin-top: 20vh;
