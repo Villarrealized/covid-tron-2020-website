@@ -645,6 +645,7 @@ button {
 }
 .game-box {
     float: right;
+    max-height: 450px;
 }
 #cta-section h1 {
     font-size: 3.5rem;
